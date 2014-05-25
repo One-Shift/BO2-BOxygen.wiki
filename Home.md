@@ -1,1 +1,0 @@
-Welcome to the bo2 wiki!
