@@ -1,4 +1,6 @@
-1. Descarregue o seguinte ficheiro preparado com toda a nossa estrutura de pastas: [nexus_pt_website_base.zip](http://nexus-pt.eu/download/nexus_pt_website_base.zip)
+1. Descarregue o seguinte ficheiro preparado com toda a nossa estrutura de pastas: [BO2-Website-Base
+](https://github.com/NexuS-Pt/BO2-Website-Base.git)
+* Saber mais sobre a nossa estrutura na página dedicada ao efeito, nesta Wiki.
 
 2. Descompacte e coloque o conteúdo do nosso ficheiro na pasta do projeto.
 
