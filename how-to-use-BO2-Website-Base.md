@@ -16,3 +16,6 @@ Esta estrutura de pastas encontra-se em desenvolvimento desde meados de 2010, se
 * templates/
 * u-docs/
 * u-img/
+
+
+### Para adicionar uma página
