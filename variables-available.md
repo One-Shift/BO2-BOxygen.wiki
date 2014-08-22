@@ -1,11 +1,13 @@
-$auth
+$auth (values: true or false)
 
-$authData
+$authData (values: array (id => 1, name => "system", password => "flasdjfhSDF8AsdfSD9FGGDFG897g9sd8fg7"))
 
-$pg
+$pg (ex.: "home")
 
-$lg
+$lg (ex.: 1)
 
-$id
+$lg_s (ex.: "pt")
 
-$a
+$id (ex.: 22)
+
+$a (ex.: "del")
